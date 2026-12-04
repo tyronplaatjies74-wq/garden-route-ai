@@ -1,28 +1,6 @@
 {
-  "last_updated": "2026-12-03T06:10:11+00:00",
+  "last_updated": "2026-12-04T14:17:28+00:00",
   "events": [
-    {
-      "id": "67ded445254d",
-      "title": "GROND dance production",
-      "town": "George",
-      "date": "2026-11-28",
-      "link": "https://georgeherald.com/Entertainment/Article/eyes-on-arts-upcoming-entertainment-highlights-in-george-and-surrounds-202611250456",
-      "source": "events_george",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
-    },
-    {
-      "id": "228be387d139",
-      "title": "Carpe Musicam! Christmas Concerts",
-      "town": "George",
-      "date": "2026-11-29",
-      "link": "https://georgeherald.com/Entertainment/Article/eyes-on-arts-upcoming-entertainment-highlights-in-george-and-surrounds-202611250456",
-      "source": "events_george",
-      "start_date": "2026-11-29",
-      "end_date": "2026-12-13",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
-    },
     {
       "id": "36cef37cf6a3",
       "title": "Friday Market Knysna",
@@ -33,7 +11,18 @@
       "start_date": "2026-12-04",
       "end_date": "2026-12-04",
       "recurrence": "weekly:friday",
-      "scraped_at": "2026-12-03T06:09:57+00:00"
+      "scraped_at": "2026-12-04T14:17:15+00:00"
+    },
+    {
+      "id": "38d9104dc836",
+      "title": "Surfers Ball 2026",
+      "town": "Plettenberg Bay",
+      "date": "2026-12-04",
+      "link": "https://www.toodoo.co.za/surfers-ball-2026/",
+      "source": "events_plett",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "scraped_at": "2026-12-04T14:17:28+00:00"
     },
     {
       "id": "10c82d366b96",
@@ -44,7 +33,7 @@
       "source": "events_george",
       "start_date": "2026-12-05",
       "end_date": "2026-12-05",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "bed67229c9c0",
@@ -56,7 +45,7 @@
       "start_date": "2026-12-05",
       "end_date": "2026-12-05",
       "recurrence": "weekly:saturday",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "d37340c54c45",
@@ -68,40 +57,29 @@
       "start_date": "2026-12-05",
       "end_date": "2026-12-05",
       "recurrence": "weekly:saturday",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "151556a14376",
       "title": "Eden Camerata Year-end Concert",
       "town": "George",
       "date": "2026-12-05",
-      "link": "https://georgeherald.com/Entertainment/Article/eyes-on-arts-upcoming-entertainment-highlights-in-george-and-surrounds-202611250456",
+      "link": "https://georgeherald.com/Entertainment/Article/eyes-on-arts-upcoming-entertainment-highlights-in-george-and-surrounds-202612030611",
       "source": "events_george",
       "start_date": "2026-12-05",
       "end_date": "2026-12-05",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "81d1057e8d33",
       "title": "The Wizard of Oz - A Pantomime Adventure!",
       "town": "George",
       "date": "2026-12-05",
-      "link": "https://georgeherald.com/Entertainment/Article/eyes-on-arts-upcoming-entertainment-highlights-in-george-and-surrounds-202611250456",
+      "link": "https://georgeherald.com/Entertainment/Article/eyes-on-arts-upcoming-entertainment-highlights-in-george-and-surrounds-202612030611",
       "source": "events_george",
       "start_date": "2026-12-05",
       "end_date": "2026-12-19",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
-    },
-    {
-      "id": "420fd288ae20",
-      "title": "Garden Route Junior Bush Camp at Groenvlei",
-      "town": "Sedgefield",
-      "date": "2026-12-05",
-      "link": "https://www.toodoo.co.za/garden-route-junior-bush-camp-at-groenvlei/",
-      "source": "events_sedgefield",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "scraped_at": "2026-12-03T06:09:43+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "46bd89155c8f",
@@ -113,7 +91,7 @@
       "start_date": "2026-12-05",
       "end_date": "2026-12-05",
       "recurrence": "weekly:saturday",
-      "scraped_at": "2026-12-03T06:09:43+00:00"
+      "scraped_at": "2026-12-04T14:17:02+00:00"
     },
     {
       "id": "dcbd9109a67d",
@@ -125,7 +103,7 @@
       "start_date": "2026-12-05",
       "end_date": "2026-12-05",
       "recurrence": "weekly:saturday",
-      "scraped_at": "2026-12-03T06:09:43+00:00"
+      "scraped_at": "2026-12-04T14:17:02+00:00"
     },
     {
       "id": "026b93525c0b",
@@ -137,7 +115,7 @@
       "start_date": "2026-12-05",
       "end_date": "2026-12-05",
       "recurrence": "weekly:saturday",
-      "scraped_at": "2026-12-03T06:09:43+00:00"
+      "scraped_at": "2026-12-04T14:17:02+00:00"
     },
     {
       "id": "ea19da60e8f3",
@@ -149,7 +127,7 @@
       "start_date": "2026-12-05",
       "end_date": "2026-12-05",
       "recurrence": "weekly:saturday",
-      "scraped_at": "2026-12-03T06:09:43+00:00"
+      "scraped_at": "2026-12-04T14:17:02+00:00"
     },
     {
       "id": "9fb761adcac7",
@@ -161,7 +139,7 @@
       "start_date": "2026-12-05",
       "end_date": "2026-12-05",
       "recurrence": "weekly:saturday",
-      "scraped_at": "2026-12-03T06:09:43+00:00"
+      "scraped_at": "2026-12-04T14:17:02+00:00"
     },
     {
       "id": "0191d8fd2583",
@@ -172,7 +150,7 @@
       "source": "events_knysna",
       "start_date": "2026-12-05",
       "end_date": "2026-12-05",
-      "scraped_at": "2026-12-03T06:09:57+00:00"
+      "scraped_at": "2026-12-04T14:17:15+00:00"
     },
     {
       "id": "08ea0405959a",
@@ -183,7 +161,7 @@
       "source": "events_george",
       "start_date": "2026-12-06",
       "end_date": "2026-12-06",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "0af35b6404b1",
@@ -194,7 +172,7 @@
       "source": "events_george",
       "start_date": "2026-12-06",
       "end_date": "2026-12-06",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "f7d31bb95220",
@@ -206,7 +184,7 @@
       "start_date": "2026-12-06",
       "end_date": "2026-12-06",
       "recurrence": "weekly:sunday",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "6ff834836fea",
@@ -217,7 +195,7 @@
       "source": "events_knysna",
       "start_date": "2026-12-06",
       "end_date": "2026-12-06",
-      "scraped_at": "2026-12-03T06:09:57+00:00"
+      "scraped_at": "2026-12-04T14:17:15+00:00"
     },
     {
       "id": "d3d7868c610c",
@@ -229,7 +207,7 @@
       "start_date": "2026-12-09",
       "end_date": "2026-12-09",
       "recurrence": "weekly:wednesday",
-      "scraped_at": "2026-12-03T06:10:11+00:00"
+      "scraped_at": "2026-12-04T14:17:28+00:00"
     },
     {
       "id": "dc306f88345b",
@@ -240,7 +218,7 @@
       "source": "events_george",
       "start_date": "2026-12-10",
       "end_date": "2026-12-10",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "f188713fe976",
@@ -251,7 +229,7 @@
       "source": "events_george",
       "start_date": "2026-12-10",
       "end_date": "2026-12-10",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "6d4811400312",
@@ -262,29 +240,29 @@
       "source": "events_george",
       "start_date": "2026-12-11",
       "end_date": "2026-12-11",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "92b68d76f7a5",
       "title": "Christmas in Strings",
       "town": "George",
       "date": "2026-12-11",
-      "link": "https://georgeherald.com/Entertainment/Article/eyes-on-arts-upcoming-entertainment-highlights-in-george-and-surrounds-202611250456",
+      "link": "https://georgeherald.com/Entertainment/Article/eyes-on-arts-upcoming-entertainment-highlights-in-george-and-surrounds-202612030611",
       "source": "events_george",
       "start_date": "2026-12-11",
       "end_date": "2026-12-11",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "8a6c4f6c1905",
       "title": "The Music of the Bee Gees and Friends",
       "town": "George",
       "date": "2026-12-11",
-      "link": "https://georgeherald.com/Entertainment/Article/eyes-on-arts-upcoming-entertainment-highlights-in-george-and-surrounds-202611250456",
+      "link": "https://georgeherald.com/Entertainment/Article/eyes-on-arts-upcoming-entertainment-highlights-in-george-and-surrounds-202612030611",
       "source": "events_george",
       "start_date": "2026-12-11",
       "end_date": "2026-12-11",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "97ec3ba4adaa",
@@ -295,7 +273,7 @@
       "source": "events_knysna",
       "start_date": "2026-12-11",
       "end_date": "2026-12-11",
-      "scraped_at": "2026-12-03T06:09:57+00:00"
+      "scraped_at": "2026-12-04T14:17:15+00:00"
     },
     {
       "id": "91c908918a27",
@@ -306,7 +284,7 @@
       "source": "events_knysna",
       "start_date": "2026-12-11",
       "end_date": "2026-12-11",
-      "scraped_at": "2026-12-03T06:09:57+00:00"
+      "scraped_at": "2026-12-04T14:17:15+00:00"
     },
     {
       "id": "583403c68f9a",
@@ -317,7 +295,7 @@
       "source": "events_plett",
       "start_date": "2026-12-11",
       "end_date": "2026-12-11",
-      "scraped_at": "2026-12-03T06:10:11+00:00"
+      "scraped_at": "2026-12-04T14:17:28+00:00"
     },
     {
       "id": "3620d8345f21",
@@ -328,7 +306,7 @@
       "source": "events_george",
       "start_date": "2026-12-12",
       "end_date": "2026-12-12",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "b3f0101a9403",
@@ -339,7 +317,7 @@
       "source": "events_george",
       "start_date": "2026-12-12",
       "end_date": "2027-01-02",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "7d281588b9d0",
@@ -350,7 +328,7 @@
       "source": "events_george",
       "start_date": "2026-12-12",
       "end_date": "2026-12-12",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "fd40e4094753",
@@ -361,7 +339,7 @@
       "source": "events_george",
       "start_date": "2026-12-12",
       "end_date": "2026-12-12",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "856ab5a45517",
@@ -372,7 +350,18 @@
       "source": "events_george",
       "start_date": "2026-12-12",
       "end_date": "2026-12-12",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
+    },
+    {
+      "id": "14d8c67c5d7c",
+      "title": "Tres Vox",
+      "town": "George",
+      "date": "2026-12-12",
+      "link": "https://georgeherald.com/Entertainment/Article/eyes-on-arts-upcoming-entertainment-highlights-in-george-and-surrounds-202612030611",
+      "source": "events_george",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "bb5a5f8c1ba7",
@@ -383,7 +372,7 @@
       "source": "events_sedgefield",
       "start_date": "2026-12-12",
       "end_date": "2026-12-12",
-      "scraped_at": "2026-12-03T06:09:43+00:00"
+      "scraped_at": "2026-12-04T14:17:02+00:00"
     },
     {
       "id": "7f1594c4f7ac",
@@ -394,7 +383,7 @@
       "source": "events_knysna",
       "start_date": "2026-12-12",
       "end_date": "2026-12-12",
-      "scraped_at": "2026-12-03T06:09:57+00:00"
+      "scraped_at": "2026-12-04T14:17:15+00:00"
     },
     {
       "id": "1587700d7c77",
@@ -405,7 +394,7 @@
       "source": "events_george",
       "start_date": "2026-12-13",
       "end_date": "2026-12-13",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "35a8cecdf849",
@@ -416,7 +405,18 @@
       "source": "events_george",
       "start_date": "2026-12-13",
       "end_date": "2026-12-13",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
+    },
+    {
+      "id": "38aab352ecac",
+      "title": "DIE BUSHLAP MUSIEKFEES 2026",
+      "town": "George",
+      "date": "2026-12-13",
+      "link": "https://www.toodoo.co.za/die-bushlap-musiekfees-2026/",
+      "source": "events_george",
+      "start_date": "2026-12-13",
+      "end_date": "2027-01-04",
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "3121a1a73018",
@@ -427,7 +427,7 @@
       "source": "events_knysna",
       "start_date": "2026-12-13",
       "end_date": "2026-12-13",
-      "scraped_at": "2026-12-03T06:09:57+00:00"
+      "scraped_at": "2026-12-04T14:17:15+00:00"
     },
     {
       "id": "3ceff6629f91",
@@ -438,7 +438,18 @@
       "source": "events_plett",
       "start_date": "2026-12-13",
       "end_date": "2026-12-13",
-      "scraped_at": "2026-12-03T06:10:11+00:00"
+      "scraped_at": "2026-12-04T14:17:28+00:00"
+    },
+    {
+      "id": "6fad376debaf",
+      "title": "Movies at the Beach presents Toy Story @ Hobie Beach",
+      "town": "Plettenberg Bay",
+      "date": "2026-12-13",
+      "link": "https://www.toodoo.co.za/movies-at-the-beach-presents-toy-story-hobie-beach/",
+      "source": "events_plett",
+      "start_date": "2026-12-13",
+      "end_date": "2026-12-13",
+      "scraped_at": "2026-12-04T14:17:28+00:00"
     },
     {
       "id": "71f7cd486b1c",
@@ -449,7 +460,18 @@
       "source": "events_george",
       "start_date": "2026-12-15",
       "end_date": "2026-12-15",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
+    },
+    {
+      "id": "3928b27f5ef9",
+      "title": "KIDDIES FUN ZONE",
+      "town": "George",
+      "date": "2026-12-15",
+      "link": "https://www.toodoo.co.za/kiddies-fun-zone/",
+      "source": "events_george",
+      "start_date": "2026-12-15",
+      "end_date": "2026-12-15",
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "ff4524b8b4a3",
@@ -460,7 +482,7 @@
       "source": "events_knysna",
       "start_date": "2026-12-15",
       "end_date": "2026-12-15",
-      "scraped_at": "2026-12-03T06:09:57+00:00"
+      "scraped_at": "2026-12-04T14:17:15+00:00"
     },
     {
       "id": "160a5d75d519",
@@ -471,7 +493,7 @@
       "source": "events_knysna",
       "start_date": "2026-12-15",
       "end_date": "2026-12-15",
-      "scraped_at": "2026-12-03T06:09:57+00:00"
+      "scraped_at": "2026-12-04T14:17:15+00:00"
     },
     {
       "id": "676a831a21a0",
@@ -482,7 +504,7 @@
       "source": "events_george",
       "start_date": "2026-12-16",
       "end_date": "2026-12-16",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "8019384acbd4",
@@ -493,7 +515,7 @@
       "source": "events_george",
       "start_date": "2026-12-16",
       "end_date": "2026-12-16",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "5e61715f5027",
@@ -504,7 +526,18 @@
       "source": "events_george",
       "start_date": "2026-12-16",
       "end_date": "2026-12-16",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
+    },
+    {
+      "id": "844756bd1913",
+      "title": "CONVILLE AQUATICS WATER SAFETY FESTIVAL 2026",
+      "town": "George",
+      "date": "2026-12-16",
+      "link": "https://www.toodoo.co.za/conville-aquatics-water-safety-festival-2026/",
+      "source": "events_george",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-16",
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "dc0d3c705c0f",
@@ -515,7 +548,7 @@
       "source": "events_knysna",
       "start_date": "2026-12-16",
       "end_date": "2026-12-16",
-      "scraped_at": "2026-12-03T06:09:57+00:00"
+      "scraped_at": "2026-12-04T14:17:15+00:00"
     },
     {
       "id": "20c809f0f195",
@@ -526,7 +559,7 @@
       "source": "events_knysna",
       "start_date": "2026-12-17",
       "end_date": "2026-12-17",
-      "scraped_at": "2026-12-03T06:09:57+00:00"
+      "scraped_at": "2026-12-04T14:17:15+00:00"
     },
     {
       "id": "7d75d483cb84",
@@ -537,7 +570,18 @@
       "source": "events_george",
       "start_date": "2026-12-18",
       "end_date": "2026-12-18",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
+    },
+    {
+      "id": "e772532b602b",
+      "title": "Leisure Loops for Good Lungs",
+      "town": "Knysna",
+      "date": "2026-12-18",
+      "link": "https://www.toodoo.co.za/leisure-loops-for-good-lungs/",
+      "source": "events_knysna",
+      "start_date": "2026-12-18",
+      "end_date": "2026-12-18",
+      "scraped_at": "2026-12-04T14:17:15+00:00"
     },
     {
       "id": "d3107a696542",
@@ -548,7 +592,7 @@
       "source": "events_george",
       "start_date": "2026-12-19",
       "end_date": "2026-12-19",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "38a4735b7c41",
@@ -559,7 +603,7 @@
       "source": "events_knysna",
       "start_date": "2026-12-19",
       "end_date": "2026-12-19",
-      "scraped_at": "2026-12-03T06:09:57+00:00"
+      "scraped_at": "2026-12-04T14:17:15+00:00"
     },
     {
       "id": "1be6757c7dab",
@@ -570,7 +614,7 @@
       "source": "events_george",
       "start_date": "2026-12-20",
       "end_date": "2026-12-20",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "c6f16d6a401f",
@@ -581,7 +625,18 @@
       "source": "events_knysna",
       "start_date": "2026-12-20",
       "end_date": "2026-12-20",
-      "scraped_at": "2026-12-03T06:09:57+00:00"
+      "scraped_at": "2026-12-04T14:17:15+00:00"
+    },
+    {
+      "id": "4c98d09df816",
+      "title": "Love, Oh Love",
+      "town": "George",
+      "date": "2026-12-21",
+      "link": "https://georgeherald.com/Entertainment/Article/eyes-on-arts-upcoming-entertainment-highlights-in-george-and-surrounds-202612030611",
+      "source": "events_george",
+      "start_date": "2026-12-21",
+      "end_date": "2026-12-21",
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "8d85abac5f00",
@@ -592,7 +647,7 @@
       "source": "events_sedgefield",
       "start_date": "2027-01-24",
       "end_date": "2027-01-24",
-      "scraped_at": "2026-12-03T06:09:43+00:00"
+      "scraped_at": "2026-12-04T14:17:02+00:00"
     },
     {
       "id": "bc52ed7b91c6",
@@ -603,7 +658,7 @@
       "source": "events_george",
       "start_date": "2027-02-12",
       "end_date": "2027-02-12",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "6194a47abedc",
@@ -612,7 +667,7 @@
       "date": "See link for date",
       "link": "https://www.gardenroute.com/event/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "ab6d312ca292",
@@ -621,7 +676,7 @@
       "date": "See link for date",
       "link": "https://www.gardenroute.com/event/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "7f3cc674c56a",
@@ -630,7 +685,7 @@
       "date": "See link for date",
       "link": "https://www.gardenroute.com/events/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "76bae86fb01a",
@@ -639,25 +694,25 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/tru-art-gathering-exhibition-christmas-festival/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
-      "id": "065532fb4b89",
-      "title": "Hollywood in My Huis – Outdoor Movie Night",
+      "id": "caca69d28a24",
+      "title": "Surfers Ball 2026",
       "town": "Garden Route",
       "date": "See link for date",
-      "link": "https://www.toodoo.co.za/movies-at-the-beach-presents-hollywood-in-my-huis-santos-beach-mossel-bay/",
+      "link": "https://www.toodoo.co.za/surfers-ball-2026/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
-      "id": "09965ce87ed9",
-      "title": "Garden Route Junior Bush Camp at Groenvlei",
+      "id": "b0db92e67232",
+      "title": "Leisure Loops for Good Lungs",
       "town": "Garden Route",
       "date": "See link for date",
-      "link": "https://www.toodoo.co.za/garden-route-junior-bush-camp-at-groenvlei/",
+      "link": "https://www.toodoo.co.za/leisure-loops-for-good-lungs/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "63ca784f68b8",
@@ -666,7 +721,7 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/wild-oats-community-farmers-market/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "8a6a8f5e0dd8",
@@ -675,7 +730,7 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/oakhill-christmas-market/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "672ef58b95df",
@@ -684,7 +739,7 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/carpe-musicam-o-holy-night-christmas-concert-2026/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "211feae1bc07",
@@ -693,7 +748,7 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/showground-sundays-george/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "c566aa265c43",
@@ -702,7 +757,7 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/sunday-sessions-live-music/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "5df6908d3706",
@@ -711,7 +766,7 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/movies-vs-music-the-show/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "199fb8ae041b",
@@ -720,7 +775,7 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/village-drinks-garden-route/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "19bf02c042a8",
@@ -729,7 +784,7 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/the-opera-tasting/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "1baf5d0d25a0",
@@ -738,7 +793,7 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/pj-powers-live-at-blend-country-restaurant/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "2b42023b6722",
@@ -747,7 +802,7 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/pj-powers-live/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "0587eb6b50b8",
@@ -756,7 +811,7 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/jakkalberry-extreme-cycle-race-2026/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "dfb5439b1d02",
@@ -765,7 +820,7 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/garden-route-rare-plant-festival-2026/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "f88188908e2c",
@@ -774,7 +829,7 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/lets-love-local-gift-market-2026/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "c9b00c6372a0",
@@ -783,7 +838,7 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/prodive-reef-clean-ups-clear-abandoned-fishing-gear-from-rocks/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "c9f504de5584",
@@ -792,7 +847,7 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/sam-charity-shop-festive-decoration-sale/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "eecf3670d289",
@@ -801,7 +856,16 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/the-art-of-christmas-george-2026/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
+    },
+    {
+      "id": "065532fb4b89",
+      "title": "Hollywood in My Huis – Outdoor Movie Night",
+      "town": "Garden Route",
+      "date": "See link for date",
+      "link": "https://www.toodoo.co.za/movies-at-the-beach-presents-hollywood-in-my-huis-santos-beach-mossel-bay/",
+      "source": "events_george",
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "449697161fb2",
@@ -810,7 +874,16 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/lest-we-forget-a-choral-celebration/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
+    },
+    {
+      "id": "0e81968f181e",
+      "title": "DIE BUSHLAP MUSIEKFEES 2026",
+      "town": "Garden Route",
+      "date": "See link for date",
+      "link": "https://www.toodoo.co.za/die-bushlap-musiekfees-2026/",
+      "source": "events_george",
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "643257bb808c",
@@ -819,7 +892,7 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/home-of-golf-sundowner-challenge/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "438ec459b2a2",
@@ -828,7 +901,25 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/the-equine-reset/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
+    },
+    {
+      "id": "ebef63628cb3",
+      "title": "Movies at the Beach presents Toy Story @ Hobie Beach",
+      "town": "Garden Route",
+      "date": "See link for date",
+      "link": "https://www.toodoo.co.za/movies-at-the-beach-presents-toy-story-hobie-beach/",
+      "source": "events_george",
+      "scraped_at": "2026-12-04T14:16:46+00:00"
+    },
+    {
+      "id": "161c19a73695",
+      "title": "CONVILLE AQUATICS WATER SAFETY FESTIVAL 2026",
+      "town": "Garden Route",
+      "date": "See link for date",
+      "link": "https://www.toodoo.co.za/conville-aquatics-water-safety-festival-2026/",
+      "source": "events_george",
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "f2f6a047c38d",
@@ -837,7 +928,16 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/family-festive-christmas-market-st-thomas-methodist-church/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
+    },
+    {
+      "id": "2964ca82ad47",
+      "title": "KIDDIES FUN ZONE",
+      "town": "Garden Route",
+      "date": "See link for date",
+      "link": "https://www.toodoo.co.za/kiddies-fun-zone/",
+      "source": "events_george",
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "0f564c033044",
@@ -846,7 +946,7 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/ballyhoo-50-year-celebration-tour/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "f64b0e200697",
@@ -855,7 +955,7 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/hospice-christmas-celebration-on-thu-17-dec-2026-at-barringtons/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "4a9cc7782636",
@@ -864,7 +964,7 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/wet-n-wild-at-blackwaters-river-lodge/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "72d9aed0a451",
@@ -873,7 +973,7 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/raaf-hoekwil-cornerstone-creek/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "60eced638349",
@@ -882,7 +982,7 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/rocks-docks-and-hollyhocks-three-day-watercolour-workshop/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "10f65fed7f71",
@@ -891,7 +991,7 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/incognito-anita-overcomer-george-2027/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "c56abac6acbb",
@@ -900,7 +1000,7 @@
       "date": "Thursday",
       "link": "https://ontheroute.co.za/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "95f662dc9a54",
@@ -909,7 +1009,7 @@
       "date": "See link for date",
       "link": "https://ontheroute.co.za/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "690e67041449",
@@ -918,7 +1018,7 @@
       "date": "Thursday",
       "link": "https://ontheroute.co.za/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "572a08487d32",
@@ -927,7 +1027,7 @@
       "date": "See link for date",
       "link": "https://ontheroute.co.za/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "a569393f34ac",
@@ -936,7 +1036,7 @@
       "date": "See link for date",
       "link": "https://ontheroute.co.za/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "56e11000a832",
@@ -945,7 +1045,7 @@
       "date": "See link for date",
       "link": "https://ontheroute.co.za/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "1ae774ca7f8a",
@@ -954,7 +1054,7 @@
       "date": "See link for date",
       "link": "https://ontheroute.co.za/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "1383fce6cb5e",
@@ -963,7 +1063,7 @@
       "date": "See link for date",
       "link": "https://ontheroute.co.za/",
       "source": "events_george",
-      "scraped_at": "2026-12-03T06:09:28+00:00"
+      "scraped_at": "2026-12-04T14:16:46+00:00"
     },
     {
       "id": "b8b78415ba4e",
@@ -972,7 +1072,7 @@
       "date": "See link for date",
       "link": "https://ontheroute.co.za/",
       "source": "events_knysna",
-      "scraped_at": "2026-12-03T06:09:57+00:00"
+      "scraped_at": "2026-12-04T14:17:15+00:00"
     },
     {
       "id": "ec726011e690",
@@ -981,7 +1081,7 @@
       "date": "See link for date",
       "link": "https://ontheroute.co.za/",
       "source": "events_knysna",
-      "scraped_at": "2026-12-03T06:09:57+00:00"
+      "scraped_at": "2026-12-04T14:17:15+00:00"
     },
     {
       "id": "99d6b5108c25",
@@ -990,7 +1090,7 @@
       "date": "See link for date",
       "link": "https://ontheroute.co.za/",
       "source": "events_knysna",
-      "scraped_at": "2026-12-03T06:09:57+00:00"
+      "scraped_at": "2026-12-04T14:17:15+00:00"
     },
     {
       "id": "15bcaad2c4c2",
@@ -999,7 +1099,7 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/barringtons-wine-festival-in-plett-wednesday-16-december-2026/",
       "source": "events_plett",
-      "scraped_at": "2026-12-03T06:10:11+00:00"
+      "scraped_at": "2026-12-04T14:17:28+00:00"
     },
     {
       "id": "a6809eb6f374",
@@ -1008,7 +1108,7 @@
       "date": "See link for date",
       "link": "https://ontheroute.co.za/",
       "source": "events_plett",
-      "scraped_at": "2026-12-03T06:10:11+00:00"
+      "scraped_at": "2026-12-04T14:17:28+00:00"
     }
   ]
 }
