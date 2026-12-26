@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-25T13:00:53+00:00",
-  "events": 62,
+  "last_updated": "2026-12-26T12:23:24+00:00",
+  "events": 69,
   "restaurants": 4,
   "pruned_expired": 0,
   "sources": {
     "events_george": {
       "status": "ok",
-      "count": 46
+      "count": 50
     },
     "events_sedgefield": {
       "status": "ok",
@@ -14,11 +14,11 @@
     },
     "events_knysna": {
       "status": "ok",
-      "count": 8
+      "count": 10
     },
     "events_plett": {
       "status": "ok",
-      "count": 1
+      "count": 2
     }
   }
 }
