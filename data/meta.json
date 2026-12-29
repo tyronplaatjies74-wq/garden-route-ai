@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-28T15:30:42+00:00",
-  "events": 54,
+  "last_updated": "2026-12-29T14:30:17+00:00",
+  "events": 58,
   "restaurants": 4,
   "pruned_expired": 1,
   "sources": {
     "events_george": {
       "status": "ok",
-      "count": 40
+      "count": 43
     },
     "events_sedgefield": {
       "status": "ok",
@@ -18,7 +18,7 @@
     },
     "events_plett": {
       "status": "ok",
-      "count": 1
+      "count": 2
     }
   }
 }
