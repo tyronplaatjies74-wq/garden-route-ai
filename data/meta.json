@@ -1,6 +1,6 @@
 {
-  "last_updated": "2027-01-01T14:28:33+00:00",
-  "events": 57,
+  "last_updated": "2027-01-02T12:59:41+00:00",
+  "events": 55,
   "restaurants": 4,
   "pruned_expired": 0,
   "sources": {
@@ -14,11 +14,11 @@
     },
     "events_knysna": {
       "status": "ok",
-      "count": 7
+      "count": 6
     },
     "events_plett": {
       "status": "ok",
-      "count": 4
+      "count": 3
     }
   }
 }

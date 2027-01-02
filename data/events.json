@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T14:28:33+00:00",
+  "last_updated": "2027-01-02T12:59:41+00:00",
   "events": [
     {
       "id": "7075f27b8f2b",
@@ -10,7 +10,7 @@
       "source": "events_george",
       "start_date": "2026-12-11",
       "end_date": "2027-01-02",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "b3f0101a9403",
@@ -21,7 +21,7 @@
       "source": "events_george",
       "start_date": "2026-12-12",
       "end_date": "2027-01-02",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "38aab352ecac",
@@ -32,41 +32,7 @@
       "source": "events_george",
       "start_date": "2026-12-13",
       "end_date": "2027-01-04",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
-    },
-    {
-      "id": "19c5642932e7",
-      "title": "New Year’s Eve at Vineam Castle",
-      "town": "George",
-      "date": "2026-12-31",
-      "link": "https://www.toodoo.co.za/new-years-eve-at-vineam-castle/",
-      "source": "events_george",
-      "start_date": "2026-12-31",
-      "end_date": "2027-01-01",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
-    },
-    {
-      "id": "4ce247e5b08c",
-      "title": "Marea Brava – New Year’s Eve at Surf Café | Plett Tourism",
-      "town": "Knysna",
-      "date": "2026-12-31",
-      "link": "https://www.toodoo.co.za/marea-brava-new-years-eve-at-surf-cafe-plett-tourism/",
-      "source": "events_knysna",
-      "start_date": "2026-12-31",
-      "end_date": "2027-01-01",
-      "scraped_at": "2027-01-01T14:28:22+00:00"
-    },
-    {
-      "id": "36cef37cf6a3",
-      "title": "Friday Market Knysna",
-      "town": "Knysna",
-      "date": "2027-01-01",
-      "link": "https://ontheroute.co.za/garden-route-market-guide/",
-      "source": "events_knysna",
-      "start_date": "2027-01-01",
-      "end_date": "2027-01-01",
-      "recurrence": "weekly:friday",
-      "scraped_at": "2027-01-01T14:28:22+00:00"
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "7acb5e2bc123",
@@ -77,7 +43,7 @@
       "source": "events_george",
       "start_date": "2027-01-02",
       "end_date": "2027-01-02",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "2bc798035622",
@@ -88,7 +54,7 @@
       "source": "events_george",
       "start_date": "2027-01-02",
       "end_date": "2027-01-02",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "bed67229c9c0",
@@ -100,7 +66,7 @@
       "start_date": "2027-01-02",
       "end_date": "2027-01-02",
       "recurrence": "weekly:saturday",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "d37340c54c45",
@@ -112,7 +78,7 @@
       "start_date": "2027-01-02",
       "end_date": "2027-01-02",
       "recurrence": "weekly:saturday",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "46bd89155c8f",
@@ -124,7 +90,7 @@
       "start_date": "2027-01-02",
       "end_date": "2027-01-02",
       "recurrence": "weekly:saturday",
-      "scraped_at": "2027-01-01T14:28:10+00:00"
+      "scraped_at": "2027-01-02T12:59:01+00:00"
     },
     {
       "id": "dcbd9109a67d",
@@ -136,7 +102,7 @@
       "start_date": "2027-01-02",
       "end_date": "2027-01-02",
       "recurrence": "weekly:saturday",
-      "scraped_at": "2027-01-01T14:28:10+00:00"
+      "scraped_at": "2027-01-02T12:59:01+00:00"
     },
     {
       "id": "026b93525c0b",
@@ -148,7 +114,7 @@
       "start_date": "2027-01-02",
       "end_date": "2027-01-02",
       "recurrence": "weekly:saturday",
-      "scraped_at": "2027-01-01T14:28:10+00:00"
+      "scraped_at": "2027-01-02T12:59:01+00:00"
     },
     {
       "id": "ea19da60e8f3",
@@ -160,7 +126,7 @@
       "start_date": "2027-01-02",
       "end_date": "2027-01-02",
       "recurrence": "weekly:saturday",
-      "scraped_at": "2027-01-01T14:28:10+00:00"
+      "scraped_at": "2027-01-02T12:59:01+00:00"
     },
     {
       "id": "9fb761adcac7",
@@ -172,7 +138,7 @@
       "start_date": "2027-01-02",
       "end_date": "2027-01-02",
       "recurrence": "weekly:saturday",
-      "scraped_at": "2027-01-01T14:28:10+00:00"
+      "scraped_at": "2027-01-02T12:59:01+00:00"
     },
     {
       "id": "7be855c23c90",
@@ -183,7 +149,7 @@
       "source": "events_knysna",
       "start_date": "2027-01-02",
       "end_date": "2027-01-02",
-      "scraped_at": "2027-01-01T14:28:22+00:00"
+      "scraped_at": "2027-01-02T12:59:25+00:00"
     },
     {
       "id": "637ba7ba4fcc",
@@ -194,7 +160,18 @@
       "source": "events_plett",
       "start_date": "2027-01-02",
       "end_date": "2027-01-02",
-      "scraped_at": "2027-01-01T14:28:33+00:00"
+      "scraped_at": "2027-01-02T12:59:41+00:00"
+    },
+    {
+      "id": "c04151931575",
+      "title": "RED MEN TRAIL RUN",
+      "town": "George",
+      "date": "2027-01-03",
+      "link": "https://www.toodoo.co.za/red-men-trail-run/",
+      "source": "events_george",
+      "start_date": "2027-01-03",
+      "end_date": "2027-01-03",
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "f7d31bb95220",
@@ -206,7 +183,7 @@
       "start_date": "2027-01-03",
       "end_date": "2027-01-03",
       "recurrence": "weekly:sunday",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "1f2e8ee54b86",
@@ -217,7 +194,7 @@
       "source": "events_sedgefield",
       "start_date": "2027-01-03",
       "end_date": "2027-01-03",
-      "scraped_at": "2027-01-01T14:28:10+00:00"
+      "scraped_at": "2027-01-02T12:59:01+00:00"
     },
     {
       "id": "d3d7868c610c",
@@ -229,7 +206,30 @@
       "start_date": "2027-01-06",
       "end_date": "2027-01-06",
       "recurrence": "weekly:wednesday",
-      "scraped_at": "2027-01-01T14:28:33+00:00"
+      "scraped_at": "2027-01-02T12:59:41+00:00"
+    },
+    {
+      "id": "b040bda7f28a",
+      "title": "A TRIBUTE TO ELTON JOHN LIVE IN WILDERNESS",
+      "town": "George",
+      "date": "2027-01-08",
+      "link": "https://www.toodoo.co.za/a-tribute-to-elton-john-live-in-wilderness/",
+      "source": "events_george",
+      "start_date": "2027-01-08",
+      "end_date": "2027-01-08",
+      "scraped_at": "2027-01-02T12:58:21+00:00"
+    },
+    {
+      "id": "36cef37cf6a3",
+      "title": "Friday Market Knysna",
+      "town": "Knysna",
+      "date": "2027-01-08",
+      "link": "https://ontheroute.co.za/garden-route-market-guide/",
+      "source": "events_knysna",
+      "start_date": "2027-01-08",
+      "end_date": "2027-01-08",
+      "recurrence": "weekly:friday",
+      "scraped_at": "2027-01-02T12:59:25+00:00"
     },
     {
       "id": "8d85abac5f00",
@@ -240,7 +240,7 @@
       "source": "events_sedgefield",
       "start_date": "2027-01-24",
       "end_date": "2027-01-24",
-      "scraped_at": "2027-01-01T14:28:10+00:00"
+      "scraped_at": "2027-01-02T12:59:01+00:00"
     },
     {
       "id": "bc52ed7b91c6",
@@ -251,7 +251,7 @@
       "source": "events_george",
       "start_date": "2027-02-12",
       "end_date": "2027-02-12",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "cf80ba15e6eb",
@@ -262,7 +262,7 @@
       "source": "events_george",
       "start_date": "2027-12-20",
       "end_date": "2027-12-20",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "aaafd5232cb6",
@@ -273,7 +273,7 @@
       "source": "events_george",
       "start_date": "2027-12-22",
       "end_date": "2027-12-22",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "bcfcc97fdf9f",
@@ -284,7 +284,7 @@
       "source": "events_george",
       "start_date": "2027-12-23",
       "end_date": "2027-12-23",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "0f44dae53376",
@@ -295,7 +295,7 @@
       "source": "events_george",
       "start_date": "2027-12-26",
       "end_date": "2027-12-26",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "db1c8cbad972",
@@ -306,7 +306,7 @@
       "source": "events_george",
       "start_date": "2027-12-27",
       "end_date": "2027-12-27",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "6194a47abedc",
@@ -315,7 +315,7 @@
       "date": "See link for date",
       "link": "https://www.gardenroute.com/event/",
       "source": "events_george",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "ab6d312ca292",
@@ -324,7 +324,7 @@
       "date": "See link for date",
       "link": "https://www.gardenroute.com/event/",
       "source": "events_george",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "7f3cc674c56a",
@@ -333,7 +333,7 @@
       "date": "See link for date",
       "link": "https://www.gardenroute.com/events/",
       "source": "events_george",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "d336fc517ed7",
@@ -342,7 +342,7 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/the-market-transnet-transport-museum/",
       "source": "events_george",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "f88188908e2c",
@@ -351,7 +351,7 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/lets-love-local-gift-market-2026/",
       "source": "events_george",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "0e81968f181e",
@@ -360,25 +360,7 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/die-bushlap-musiekfees-2026/",
       "source": "events_george",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
-    },
-    {
-      "id": "8409a526d3c8",
-      "title": "Justin Vega – Diaz Beach Bash New Years Countdown",
-      "town": "Garden Route",
-      "date": "See link for date",
-      "link": "https://www.toodoo.co.za/justin-vega-diaz-beach-bash-new-years-countdown/",
-      "source": "events_george",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
-    },
-    {
-      "id": "303bd2fbaf3c",
-      "title": "New Year’s Eve at Vineam Castle",
-      "town": "Garden Route",
-      "date": "See link for date",
-      "link": "https://www.toodoo.co.za/new-years-eve-at-vineam-castle/",
-      "source": "events_george",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "cd882885cba5",
@@ -387,7 +369,7 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/bloudam-adventure-pancakes-at-montagu-pass/",
       "source": "events_george",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "935defdffbd1",
@@ -396,7 +378,7 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/prime-circle-at-fancourt/",
       "source": "events_george",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "e0292e25d58a",
@@ -405,7 +387,7 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/movies-at-the-beach-presents-mamma-mia-hobie-beach/",
       "source": "events_george",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "63ca784f68b8",
@@ -414,7 +396,7 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/wild-oats-community-farmers-market/",
       "source": "events_george",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "09965ce87ed9",
@@ -423,7 +405,16 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/garden-route-junior-bush-camp-at-groenvlei/",
       "source": "events_george",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
+      "scraped_at": "2027-01-02T12:58:21+00:00"
+    },
+    {
+      "id": "4b01a9367692",
+      "title": "RED MEN TRAIL RUN",
+      "town": "Garden Route",
+      "date": "See link for date",
+      "link": "https://www.toodoo.co.za/red-men-trail-run/",
+      "source": "events_george",
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "211feae1bc07",
@@ -432,7 +423,7 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/showground-sundays-george/",
       "source": "events_george",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "c566aa265c43",
@@ -441,7 +432,7 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/sunday-sessions-live-music/",
       "source": "events_george",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "60eced638349",
@@ -450,7 +441,7 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/rocks-docks-and-hollyhocks-three-day-watercolour-workshop/",
       "source": "events_george",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "10f65fed7f71",
@@ -459,7 +450,7 @@
       "date": "See link for date",
       "link": "https://www.toodoo.co.za/incognito-anita-overcomer-george-2027/",
       "source": "events_george",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "c56abac6acbb",
@@ -468,7 +459,7 @@
       "date": "Thursday",
       "link": "https://ontheroute.co.za/",
       "source": "events_george",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "95f662dc9a54",
@@ -477,7 +468,7 @@
       "date": "See link for date",
       "link": "https://ontheroute.co.za/",
       "source": "events_george",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "690e67041449",
@@ -486,7 +477,7 @@
       "date": "Thursday",
       "link": "https://ontheroute.co.za/",
       "source": "events_george",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "572a08487d32",
@@ -495,7 +486,7 @@
       "date": "See link for date",
       "link": "https://ontheroute.co.za/",
       "source": "events_george",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "a569393f34ac",
@@ -504,7 +495,7 @@
       "date": "See link for date",
       "link": "https://ontheroute.co.za/",
       "source": "events_george",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "56e11000a832",
@@ -513,7 +504,7 @@
       "date": "See link for date",
       "link": "https://ontheroute.co.za/",
       "source": "events_george",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "1383fce6cb5e",
@@ -522,7 +513,7 @@
       "date": "See link for date",
       "link": "https://ontheroute.co.za/",
       "source": "events_george",
-      "scraped_at": "2027-01-01T14:27:58+00:00"
+      "scraped_at": "2027-01-02T12:58:21+00:00"
     },
     {
       "id": "a4d9262b73da",
@@ -531,7 +522,7 @@
       "date": "See link for date",
       "link": "https://ontheroute.co.za/",
       "source": "events_knysna",
-      "scraped_at": "2027-01-01T14:28:22+00:00"
+      "scraped_at": "2027-01-02T12:59:25+00:00"
     },
     {
       "id": "613505799273",
@@ -540,7 +531,7 @@
       "date": "See link for date",
       "link": "https://ontheroute.co.za/",
       "source": "events_knysna",
-      "scraped_at": "2027-01-01T14:28:22+00:00"
+      "scraped_at": "2027-01-02T12:59:25+00:00"
     },
     {
       "id": "b8b78415ba4e",
@@ -549,7 +540,7 @@
       "date": "See link for date",
       "link": "https://ontheroute.co.za/",
       "source": "events_knysna",
-      "scraped_at": "2027-01-01T14:28:22+00:00"
+      "scraped_at": "2027-01-02T12:59:25+00:00"
     },
     {
       "id": "ec726011e690",
@@ -558,16 +549,7 @@
       "date": "See link for date",
       "link": "https://ontheroute.co.za/",
       "source": "events_knysna",
-      "scraped_at": "2027-01-01T14:28:22+00:00"
-    },
-    {
-      "id": "5e47cbc2d924",
-      "title": "Marea Brava – New Year’s Eve at Surf Café | Plett Tourism",
-      "town": "Plettenberg Bay",
-      "date": "See link for date",
-      "link": "https://www.toodoo.co.za/marea-brava-new-years-eve-at-surf-cafe-plett-tourism/",
-      "source": "events_plett",
-      "scraped_at": "2027-01-01T14:28:33+00:00"
+      "scraped_at": "2027-01-02T12:59:25+00:00"
     },
     {
       "id": "466c62d13cdf",
@@ -576,7 +558,7 @@
       "date": "See link for date",
       "link": "https://ontheroute.co.za/",
       "source": "events_plett",
-      "scraped_at": "2027-01-01T14:28:33+00:00"
+      "scraped_at": "2027-01-02T12:59:41+00:00"
     }
   ]
 }
